@@ -36,7 +36,7 @@ Student @ SWJTU
 <img src="https://raw.githubusercontent.com/ddye2/ddye2/main/assets/divider-wave.svg" width="100%" alt="" />
 
 <details>
-<summary>🎬 点击展开 · Anime Corner — 黄金裔 | Chrysos Heirs</summary>
+<summary>🎬 </summary>
 <br>
 <p align="center"><img src="https://raw.githubusercontent.com/ddye2/ddye2/main/anime/cards/phainon.svg" width="160" alt="白厄 Phainon" title="白厄 · Phainon" /><img src="https://raw.githubusercontent.com/ddye2/ddye2/main/anime/cards/mydei.svg" width="160" alt="万敌 Mydei" title="万敌 · Mydei" /><img src="https://raw.githubusercontent.com/ddye2/ddye2/main/anime/cards/castorice.svg" width="160" alt="遐蝶 Castorice" title="遐蝶 · Castorice" /><img src="https://raw.githubusercontent.com/ddye2/ddye2/main/anime/cards/tribbie.svg" width="160" alt="缇宝 Tribbie" title="缇宝 · Tribbie" /><img src="https://raw.githubusercontent.com/ddye2/ddye2/main/anime/cards/anaxa.svg" width="160" alt="那刻夏 Anaxa" title="那刻夏 · Anaxa" /></p>
 <p align="center"><img src="https://raw.githubusercontent.com/ddye2/ddye2/main/anime/cards/hyacine.svg" width="160" alt="风堇 Hyacine" title="风堇 · Hyacine" /><img src="https://raw.githubusercontent.com/ddye2/ddye2/main/anime/cards/cipher.svg" width="160" alt="赛飞儿 Cipher" title="赛飞儿 · Cipher" /><img src="https://raw.githubusercontent.com/ddye2/ddye2/main/anime/cards/aglaea.svg" width="160" alt="阿格莱雅 Aglaea" title="阿格莱雅 · Aglaea" /><img src="https://raw.githubusercontent.com/ddye2/ddye2/main/anime/cards/cerydra.svg" width="160" alt="刻律德菈 Cerydra" title="刻律德菈 · Cerydra" /><img src="https://raw.githubusercontent.com/ddye2/ddye2/main/anime/cards/hysilens.svg" width="160" alt="海瑟音 Hysilens" title="海瑟音 · Hysilens" /></p>
