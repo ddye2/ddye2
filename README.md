@@ -2,7 +2,7 @@
 
 # HAO DING
 
-**Student @ SWJTU · Remote Sensing Building Extraction × Deep Learning × Full-Stack Web**
+**Student @ SWJTU 
 
 </div>
 
