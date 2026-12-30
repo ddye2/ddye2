@@ -8,9 +8,7 @@
 
 ## 👋About
 
-西南交通大学在读学生，研究方向是基于深度学习的遥感图像建筑提取。也喜欢把模型做成能直接用的 Web 应用——从浏览器间的屏幕共享，到上传即可推理的模型演示站。
 
-Student at Southwest Jiaotong University (SWJTU), working on deep-learning-based building extraction from remote sensing imagery. I also enjoy turning models into usable web apps — from browser-to-browser screen sharing to upload-and-infer demos.
 
 ## 🛠 Tech Stack
 
