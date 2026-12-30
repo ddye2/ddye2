@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="14" viewBox="0 0 1200 14" fill="none">
+  <defs>
+    <linearGradient id="g" x1="0" y1="7" x2="1200" y2="7" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#8B5CF6"/>
+      <stop offset="0.5" stop-color="#EC4899"/>
+      <stop offset="1" stop-color="#06B6D4"/>
+    </linearGradient>
+    <linearGradient id="fade" x1="0" y1="7" x2="1200" y2="7" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="0.12" stop-color="#fff" stop-opacity="1"/>
+      <stop offset="0.88" stop-color="#fff" stop-opacity="1"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="m">
+      <rect x="0" y="0" width="1200" height="14" fill="url(#fade)"/>
+    </mask>
+    <filter id="glow" x="-5%" y="-300%" width="110%" height="700%">
+      <feGaussianBlur stdDeviation="2.5"/>
+    </filter>
+  </defs>
+  <g mask="url(#m)">
+    <rect x="0" y="5.5" width="1200" height="3" rx="1.5" fill="url(#g)" opacity="0.5" filter="url(#glow)"/>
+    <rect x="0" y="5.5" width="1200" height="3" rx="1.5" fill="url(#g)"/>
+  </g>
+</svg>
