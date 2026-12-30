@@ -2,7 +2,7 @@
 
 # HAO DING
 
-**Student @ SWJTU 
+Student @ SWJTU 
 
 </div>
 
